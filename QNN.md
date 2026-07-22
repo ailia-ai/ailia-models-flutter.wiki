@@ -1,6 +1,6 @@
 # EXEのインストール
 
-[リリースページ](https://github.com/ailia-ai/ailia-models-kotlin/releases)からzipをダウンロードし、解凍します。
+[リリースページ](https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722)からzipをダウンロードし、解凍します。
 
 # バックエンド切り替え
 
