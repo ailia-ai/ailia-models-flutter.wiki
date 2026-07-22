@@ -5,3 +5,12 @@
 - 2024/12/03 Added Whisper Streaming Mode, SAM2
 - 2024/10/07 Added gemma2
 - 2024/06/18 Added FuguMT、Tacotron2、GPT-SoVITS
+
+# リリースバイナリ
+
+Arm Windows向けのリリースバイナリ (exe) は下記のページからダウンロード可能です。  
+ailia-modeks-flutter-qnn.zipがQNNを使用したアルファ版です。
+
+# マニュアル
+
+- QNN版操作マニュアル
