@@ -4,6 +4,8 @@
 
 # モデル選択
 
+モデルをクリックで選択します。QNNマークがあるものがQNNに対応したモデルです。
+
 <img width="627" height="336" alt="demo1" src="https://github.com/user-attachments/assets/934627c4-d115-4fab-b31f-ad5bfc57e244" />
 
 # バックエンド切り替え
