@@ -4,7 +4,7 @@
 
 # モデル選択
 
-<img width="1254" height="673" alt="demo1" src="https://github.com/user-attachments/assets/934627c4-d115-4fab-b31f-ad5bfc57e244" />
+<img width="627" height="336" alt="demo1" src="https://github.com/user-attachments/assets/934627c4-d115-4fab-b31f-ad5bfc57e244" />
 
 # バックエンド切り替え
 
@@ -15,7 +15,7 @@ QnnDNN-HTP_QTI_AISW (FP16) : QNNのNPU実装
 CPU : ailiaのリファレンス実装
 ```
 
-<img width="1254" height="673" alt="demo2" src="https://github.com/user-attachments/assets/9cc19861-df9f-4547-b9cb-91d9622c488c" />
+<img width="627" height="336" alt="demo2" src="https://github.com/user-attachments/assets/9cc19861-df9f-4547-b9cb-91d9622c488c" />
 
 # QNN対応モデルの動作速度
 
