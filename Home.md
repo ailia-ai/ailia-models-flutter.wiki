@@ -3,7 +3,10 @@
 # リリースバイナリ
 
 Arm Windows向けのリリースバイナリ (exe) は下記のページからダウンロード可能です。  
-ailia-modeks-flutter-qnn.zipがQNNを使用したアルファ版です。
+ailia-modeks-flutter-arm64-x64.zipとailia-modeks-flutter-arm64-qnn.zipが安定版、  
+ailia-modeks-flutter-arm64-qnn.zipがQNNを使用したアルファ版です。  
+
+https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722
 
 # マニュアル
 
@@ -11,6 +14,7 @@ ailia-modeks-flutter-qnn.zipがQNNを使用したアルファ版です。
 
 # History
 
+- 2026/07/22 Added vit, lw-human-pose
 - 2026/07/15 Added SAM3.1
 - 2026/07/14 Added SenseVoice, ByteTrack, Detic
 - 2024/12/03 Added Whisper Streaming Mode, SAM2
