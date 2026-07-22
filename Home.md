@@ -3,7 +3,7 @@
 # リリースバイナリ
 
 Windows向けのリリースバイナリ (exe) は下記のページからダウンロード可能です。  
-ailia-modeks-flutter-x64.zipとailia-modeks-flutter-arm64-qnn.zipが安定版、  
+ailia-modeks-flutter-x64.zipとailia-modeks-flutter-arm64.zipが安定版、  
 ailia-modeks-flutter-arm64-qnn.zipがQNNを使用したアルファ版です。  
 
 https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722
