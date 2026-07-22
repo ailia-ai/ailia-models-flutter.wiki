@@ -12,7 +12,7 @@ CPU : ailiaのリファレンス実装
 ```
 # QNN対応モデルの動作速度
 
-Surface 12での計測結果です。FP16で実行しています。
+Surface Pro 12での計測結果です。FP16で実行しています。
 
 |Category|Model|CPU (ms)|NPU (ms)|
 |-----|-----|-----|-----|
