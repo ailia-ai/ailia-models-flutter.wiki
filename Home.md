@@ -7,7 +7,7 @@ ailia-modeks-flutter-qnn.zipがQNNを使用したアルファ版です。
 
 # マニュアル
 
-- QNN版操作マニュアル
+- QNN版操作マニュアル https://github.com/ailia-ai/ailia-models-flutter/wiki/QNN
 
 # History
 
