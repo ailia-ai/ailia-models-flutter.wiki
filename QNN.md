@@ -19,7 +19,7 @@ Surface Pro 12での計測結果です。FP16で実行しています。
 |PoseEstimation|lw-human-pose|65ms|15ms|
 |ObjectDetection|yolox-s|128ms|18ms|
 |Classification|resnet50|75ms|23ms|
-|Classification|vit-B/16|166ms||
-|BackgroundRemoval|u2net|||
+|Classification|vit-B/16|166ms|62ms|
+|BackgroundRemoval|u2net|435ms|182ms|
 
 (*) Imageの場合、初回推論は遅いので、2回、RUNを押してください。
