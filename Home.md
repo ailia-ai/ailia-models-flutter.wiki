@@ -2,7 +2,7 @@
 
 # リリースバイナリ
 
-Arm Windows向けのリリースバイナリ (exe) は下記のページからダウンロード可能です。  
+Windows向けのリリースバイナリ (exe) は下記のページからダウンロード可能です。  
 ailia-modeks-flutter-arm64-x64.zipとailia-modeks-flutter-arm64-qnn.zipが安定版、  
 ailia-modeks-flutter-arm64-qnn.zipがQNNを使用したアルファ版です。  
 
