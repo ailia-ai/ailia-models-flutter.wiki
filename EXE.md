@@ -1,10 +1,6 @@
 # APKのインストール
 
-[リリースページ](https://github.com/ailia-ai/ailia-models-kotlin/releases)からAPKをダウンロードし、下記のコマンドでAPKをインストールします。
-
-```
-adb install ailia-models-kotlin.apk
-```
+[リリースページ](https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722)から使用するプラットフォームのEXEをダウンロードして実行します。
 
 ## モデル切り替え
 
