@@ -2,6 +2,12 @@
 
 [リリースページ](https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722)からzipをダウンロードし、解凍します。
 
+# アプリの使用方法
+
+アプリの使用方法は下記のページを参照してください。
+
+https://github.com/ailia-ai/ailia-models-flutter/wiki/EXE
+
 # モデル選択
 
 モデルをクリックで選択します。QNNマークがあるものがQNNに対応したモデルです。
