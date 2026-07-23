@@ -2,6 +2,9 @@
 
 [リリースページ](https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722)から使用するプラットフォームのEXEをダウンロードして実行します。
 
+<img width="627" height="336" alt="demo1" src="https://github.com/user-attachments/assets/8be2d5d6-d759-4c52-8631-4222f6546430" />
+<img width="627" height="336" alt="demo2" src="https://github.com/user-attachments/assets/c9d5dc25-99b7-4441-9bc0-1f876b0266f1" />
+
 ## モデル切り替え
 
 初回起動時はPoseEstimationが選択されています。画面上部のPoseEstimationをタップするとカテゴリを、その下のモデル名をタップすると使用するモデルを変更できます。画像系モデルではImage ModeまたはCamera Modeを選択してRunをタップします。
