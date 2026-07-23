@@ -12,8 +12,6 @@ adb install ailia-models-kotlin.apk
 
 モデルが端末にない場合は、Run、Record、Generate、Sendなどを初めてタップしたときにダウンロードします。ダウンロードしたモデルはアプリ内に保存され、次回から再利用されます。
 
-<img width="540" height="1200" alt="model-switch" src="https://github.com/user-attachments/assets/d72b3a4d-335f-4595-acfa-56e268893740" />
-
 ## 個別モデル
 
 ### PoseEstimation
