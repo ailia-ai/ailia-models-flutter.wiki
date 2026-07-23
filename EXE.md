@@ -1,4 +1,4 @@
-# APKのインストール
+# EXEのインストール
 
 [リリースページ](https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722)から使用するプラットフォームのEXEをダウンロードして実行します。
 
