@@ -2,9 +2,6 @@
 
 [リリースページ](https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722)から使用するプラットフォームのEXEをダウンロードして実行します。
 
-<img width="627" height="336" alt="demo1" src="https://github.com/user-attachments/assets/8be2d5d6-d759-4c52-8631-4222f6546430" />
-<img width="627" height="336" alt="demo2" src="https://github.com/user-attachments/assets/c9d5dc25-99b7-4441-9bc0-1f876b0266f1" />
-
 ## モデル切り替え
 
 ホーム画面にはモデルのカードが一覧表示されます。カードをタップすると、そのモデルのデモ画面に移動します。デモ画面右上のドロップダウンから推論に使用する実行環境(CPU/GPUなど)を選択できます。LLM系のモデルではailia LLM用のバックエンド一覧に切り替わります。
@@ -12,6 +9,8 @@
 モデルが端末にない場合は、初めてRunや送信をタップしたときにダウンロードします。ダウンロード中は進捗バーが表示されます。ダウンロードしたモデルはアプリ内に保存されて次回から再利用され、ダウンロード済みのモデルはホーム画面のカードにチェックマークが表示されます。
 
 画像系モデルではImageまたはWeb Cameraを選択してRunをタップします。Imageではプリセット画像に対して1回推論を行い、Web Cameraではカメラ映像に対してリアルタイムに推論を行います(Stopで停止)。
+
+<img width="627" height="336" alt="demo1" src="https://github.com/user-attachments/assets/8be2d5d6-d759-4c52-8631-4222f6546430" />
 
 ## 個別モデル
 
@@ -40,6 +39,8 @@ Segment Anything 3.1は、Text promptに検出したいオブジェクト名(例
 対応モデル: YOLOX-S、Detic
 
 画像内の物体を検出します。ImageまたはWeb Cameraを選択してRunをタップすると、カテゴリ名とBounding Boxを表示します。Deticではマスクも表示され、認識解像度を320px (fast)と640px (accurate)から選択できます。
+
+<img width="627" height="336" alt="demo2" src="https://github.com/user-attachments/assets/c9d5dc25-99b7-4441-9bc0-1f876b0266f1" />
 
 ### Object Tracking
 
