@@ -10,6 +10,7 @@ https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722
 
 # マニュアル
 
+- 操作マニュアル https://github.com/ailia-ai/ailia-models-flutter/wiki/EXE
 - QNN版操作マニュアル https://github.com/ailia-ai/ailia-models-flutter/wiki/QNN
 
 # History
