@@ -15,6 +15,7 @@ https://github.com/ailia-ai/ailia-models-flutter/releases/tag/v260722
 
 # History
 
+- 2026/10/05 Added gemma4, sdxl
 - 2026/07/22 Added vit, lw-human-pose
 - 2026/07/15 Added SAM3.1
 - 2026/07/14 Added SenseVoice, ByteTrack, Detic
